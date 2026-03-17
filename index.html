@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Greenmeal Feeds Limited</title>
+
+<style>
+body{font-family:Arial;margin:0}
+header{background:#0a7d2c;color:white;padding:15px;text-align:center}
+.hero{background:#f7941d;color:white;text-align:center;padding:60px}
+.section{padding:30px;text-align:center}
+.btn{background:#0a7d2c;color:white;padding:10px 20px;text-decoration:none;border-radius:5px}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px;text-decoration:none;border-radius:50px}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Greenmeal Feeds Limited</h1>
+</header>
+
+<section class="hero">
+<h2>Your Animals, Our Passion</h2>
+<p>Quality livestock feeds for farmers in Isiolo and Northern Kenya</p>
+<a class="btn" href="#order">Order Feed</a>
+</section>
+
+<section class="section">
+<h2>Our Products</h2>
+<p>Poultry Feeds | Dairy Feeds | Pig Feeds | Goat & Sheep Feeds</p>
+</section>
+
+<section class="section" id="order">
+<h2>Order via WhatsApp</h2>
+<input id="name" placeholder="Your Name"><br><br>
+<input id="product" placeholder="Feed Type"><br><br>
+<input id="qty" placeholder="Quantity"><br><br>
+
+<button onclick="sendOrder()">Send Order</button>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/254719618578">Chat</a>
+
+<script>
+function sendOrder(){
+let name=document.getElementById("name").value;
+let product=document.getElementById("product").value;
+let qty=document.getElementById("qty").value;
+
+let msg = "Hello Greenmeal Feeds, I am " + name +
+". I want " + qty + " of " + product;
+
+window.open("https://wa.me/254719618578?text=" + encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
